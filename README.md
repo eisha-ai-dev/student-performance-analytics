@@ -51,4 +51,4 @@ Records marked "demo" are fictional. Reset restores demo records and keeps the o
 `python tests/test.py` (needs Playwright) checks sorting, search, add, undo, reset, escaping and the benchmark.
 
 ## Author
-Add your name here.
+Eisha Zahid.
